@@ -1,0 +1,15 @@
+fruits = ["Apple", "Strawberry", "Dragon Friut", "blueberry", "coconut"]
+print(fruits)
+print(fruits[0])
+print(fruits[-1])
+fruits[1] = "Mango"
+print(fruits)
+fruits.insert(2, "Watermelon")
+print(fruits)
+user_fruit = input("Enter a fruit to check if it's in the list: ")
+if user_fruit in fruits:
+    print(f"{user_fruit} is in the list!")
+else:
+    print(f"{user_fruit} is NOT in the list.")
+fruits.sort()
+print(fruits)
